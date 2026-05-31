@@ -371,7 +371,7 @@ export default function Home() {
               
               <div className="mt-6 rounded-lg overflow-hidden h-48 w-full border border-slate-700 bg-slate-800">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.4237190333333!2d73.01018511490272!3d19.17668618703058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bf7b75249a5b%3A0xc622616f7435f3b7!2sPRR%20Venture%20Private%20Limited!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                  src="https://maps.google.com/maps?q=19.2011581,73.0964855&t=&z=15&ie=UTF8&iwloc=&output=embed" 
                   width="100%" 
                   height="100%" 
                   style={{ border: 0 }} 
