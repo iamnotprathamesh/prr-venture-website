@@ -8,6 +8,9 @@ import { motion } from "framer-motion";
 // Assets
 import heroBg from "@assets/generated_images/modern_logistics_distribution_center_background.png";
 import assemblyImg from "@assets/generated_images/precision_electronics_soldering_assembly.png";
+import prrLogo from "@assets/PRR_Logo_-_JPEG_(3)_1780249587909.png";
+import astralLogo from "@assets/logo_(2)_1780249587908.png";
+import suryaLogo from "@assets/344210385_1180692595942677_245268143443127123_n_1780249587907.jpg";
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
@@ -46,9 +49,7 @@ export default function Home() {
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? "bg-white/95 backdrop-blur-md shadow-md py-3" : "bg-transparent py-5"}`}>
         <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <div className="bg-primary text-white p-2 rounded-lg">
-              <Truck className="h-6 w-6" />
-            </div>
+            <img src={prrLogo} alt="PRR Venture Logo" className="h-10 w-auto rounded-sm bg-white p-1" />
             <span className={`text-xl md:text-2xl font-bold font-heading tracking-tight ${isScrolled ? "text-slate-900" : "text-white"}`}>
               PRR Venture
             </span>
@@ -127,7 +128,7 @@ export default function Home() {
               Delivering More Than <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Materials</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-xl leading-relaxed">
-              We connect world-class manufacturers with the market. Your trusted authorized distributor for Astral Adhesives, Surya Roshni, and K9 Electrical.
+              We connect world-class manufacturers with the market. Your trusted authorized distributor for Astral Adhesives and Surya Roshni.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" onClick={() => scrollToSection("brands")} className="bg-primary hover:bg-blue-600 text-white px-8 h-12 text-base">
@@ -162,27 +163,33 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { name: "Astral Adhesives", desc: "Leading adhesive solutions for construction and industrial use.", color: "bg-blue-100 text-blue-700" },
-              { name: "Surya Roshni", desc: "Lighting solutions and steel pipes known for durability and innovation.", color: "bg-orange-100 text-orange-700" },
-              { name: "K9 Electrical", desc: "Premium electrical accessories and components.", color: "bg-green-100 text-green-700" }
-            ].map((brand, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="bg-white p-8 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-all group"
-              >
-                <div className={`w-16 h-16 rounded-xl ${brand.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
-                  <ShieldCheck className="w-8 h-8" />
-                </div>
-                <h3 className="text-xl font-bold font-heading mb-3">{brand.name}</h3>
-                <p className="text-slate-600 leading-relaxed">{brand.desc}</p>
-              </motion.div>
-            ))}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="bg-white p-8 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-all group flex flex-col items-center text-center"
+            >
+              <div className="h-24 mb-6 flex items-center justify-center">
+                <img src={astralLogo} alt="Astral Adhesives" className="h-full object-contain group-hover:scale-105 transition-transform" />
+              </div>
+              <h3 className="text-xl font-bold font-heading mb-3">Astral Adhesives</h3>
+              <p className="text-slate-600 leading-relaxed">Leading adhesive solutions for construction and industrial use.</p>
+            </motion.div>
+
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="bg-white p-8 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-all group flex flex-col items-center text-center"
+            >
+              <div className="h-24 mb-6 flex items-center justify-center">
+                <img src={suryaLogo} alt="Surya Roshni" className="h-full object-contain group-hover:scale-105 transition-transform" />
+              </div>
+              <h3 className="text-xl font-bold font-heading mb-3">Surya Roshni</h3>
+              <p className="text-slate-600 leading-relaxed">Lighting solutions and steel pipes known for durability and innovation.</p>
+            </motion.div>
           </div>
         </div>
       </section>
@@ -199,7 +206,7 @@ export default function Home() {
                 At PRR Venture Private Limited, we are more than just a link in the supply chain—we are a growing distribution enterprise. Based in the Thane region, we operate with a strong understanding of regional markets, retail networks, and evolving supply chain needs.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                {["500+ Retail Outlets", "Wide Product Range", "Timely Delivery", "Dedicated Support"].map((feat, i) => (
+                {["750+ Retail Outlets", "Wide Product Range", "Timely Delivery", "Dedicated Support"].map((feat, i) => (
                   <div key={i} className="flex items-center gap-2">
                     <CheckCircle2 className="w-5 h-5 text-primary" />
                     <span className="font-medium text-slate-800">{feat}</span>
@@ -215,7 +222,7 @@ export default function Home() {
               <div className="relative bg-slate-50 p-8 rounded-2xl border border-slate-100 shadow-lg">
                 <div className="grid grid-cols-2 gap-4">
                   <div className="bg-white p-6 rounded-xl shadow-sm text-center">
-                    <div className="text-4xl font-bold text-primary mb-2">500+</div>
+                    <div className="text-4xl font-bold text-primary mb-2">750+</div>
                     <div className="text-sm text-slate-500">Retail Partners</div>
                   </div>
                   <div className="bg-white p-6 rounded-xl shadow-sm text-center">
@@ -335,7 +342,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
             <div>
               <div className="flex items-center gap-2 text-white mb-6">
-                <Truck className="h-6 w-6 text-primary" />
+                <img src={prrLogo} alt="PRR Venture Logo" className="h-10 w-auto rounded-sm bg-white p-1" />
                 <span className="text-xl font-bold font-heading">PRR Venture</span>
               </div>
               <p className="text-slate-400 mb-6 text-sm leading-relaxed">
@@ -348,17 +355,32 @@ export default function Home() {
               <ul className="space-y-4 text-sm">
                 <li className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                  <span>Thane Region,<br/>Maharashtra, India</span>
+                  <a href="https://maps.app.goo.gl/kpBHUcCYYMHnfVtY6" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                    Thane Region,<br/>Maharashtra, India
+                  </a>
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-primary shrink-0" />
-                  <a href="mailto:contact@prrventure.com" className="hover:text-white transition-colors">contact@prrventure.com</a>
+                  <a href="mailto:info@prrventure.com" className="hover:text-white transition-colors">info@prrventure.com</a>
                 </li>
                 <li className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-primary shrink-0" />
-                  <a href="tel:+919876543210" className="hover:text-white transition-colors">+91 98765 43210</a>
+                  <a href="tel:+918850202721" className="hover:text-white transition-colors">+91 88502 02721</a>
                 </li>
               </ul>
+              
+              <div className="mt-6 rounded-lg overflow-hidden h-48 w-full border border-slate-700 bg-slate-800">
+                <iframe 
+                  src="https://maps.google.com/maps?q=Thane,+Maharashtra&t=&z=12&ie=UTF8&iwloc=&output=embed" 
+                  width="100%" 
+                  height="100%" 
+                  style={{ border: 0 }} 
+                  allowFullScreen={true} 
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="PRR Venture Location"
+                ></iframe>
+              </div>
             </div>
 
             <div>
@@ -394,7 +416,7 @@ export default function Home() {
 
       {/* WhatsApp Floating Button */}
       <a 
-        href="https://wa.me/919876543210" 
+        href="https://wa.me/918850202721" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-transform hover:scale-110 flex items-center justify-center group"
