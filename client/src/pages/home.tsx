@@ -371,7 +371,7 @@ export default function Home() {
               
               <div className="mt-6 rounded-lg overflow-hidden h-48 w-full border border-slate-700 bg-slate-800">
                 <iframe 
-                  src="https://maps.google.com/maps?q=19.2011581,73.0964855&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                  src="https://maps.google.com/maps?q=PRR+Venture+Private+Limited&t=&z=15&ie=UTF8&iwloc=&output=embed" 
                   width="100%" 
                   height="100%" 
                   style={{ border: 0 }} 
