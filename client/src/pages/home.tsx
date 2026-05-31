@@ -49,7 +49,7 @@ export default function Home() {
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? "bg-white/95 backdrop-blur-md shadow-md py-3" : "bg-transparent py-5"}`}>
         <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <img src={prrLogo} alt="PRR Venture Logo" className="h-10 w-auto rounded-sm bg-white p-1" />
+            <img src={prrLogo} alt="PRR Venture Logo" className="h-16 w-auto rounded-sm bg-white p-1" />
             <span className={`text-xl md:text-2xl font-bold font-heading tracking-tight ${isScrolled ? "text-slate-900" : "text-white"}`}>
               PRR Venture
             </span>
@@ -184,7 +184,7 @@ export default function Home() {
               transition={{ delay: 0.1 }}
               className="bg-white p-8 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-all group flex flex-col items-center text-center"
             >
-              <div className="h-24 mb-6 flex items-center justify-center">
+              <div className="h-28 mb-4 flex items-center justify-center">
                 <img src={suryaLogo} alt="Surya Roshni" className="h-full object-contain group-hover:scale-105 transition-transform" />
               </div>
               <h3 className="text-xl font-bold font-heading mb-3">Surya Roshni</h3>
@@ -371,7 +371,7 @@ export default function Home() {
               
               <div className="mt-6 rounded-lg overflow-hidden h-48 w-full border border-slate-700 bg-slate-800">
                 <iframe 
-                  src="https://maps.google.com/maps?q=Thane,+Maharashtra&t=&z=12&ie=UTF8&iwloc=&output=embed" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.4237190333333!2d73.01018511490272!3d19.17668618703058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bf7b75249a5b%3A0xc622616f7435f3b7!2sPRR%20Venture%20Private%20Limited!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
                   width="100%" 
                   height="100%" 
                   style={{ border: 0 }} 
